@@ -1,0 +1,682 @@
+[
+ {
+  "ano": 2005,
+  "titulo": "Técnico em Design — CEFET-PA (2005–2008)",
+  "area": "Formação e pesquisa",
+  "tipo": "Formação",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2009,
+  "titulo": "Bacharelado em Artes Visuais — UFPA (2009–2014)",
+  "area": "Formação e pesquisa",
+  "tipo": "Formação",
+  "descricao": "TCC \"qUORPOÉLITICO\", orientação de Ana Cláudia Leão.",
+  "link": ""
+ },
+ {
+  "ano": 2013,
+  "titulo": "Grupo de pesquisa LabAmpe — UFPA",
+  "area": "Formação e pesquisa",
+  "tipo": "Pesquisa",
+  "descricao": "Pesquisa Sobre a Pele, o Rio (2013 em diante).",
+  "link": ""
+ },
+ {
+  "ano": 2007,
+  "titulo": "Estágio em criação gráfica e marketing",
+  "area": "Design",
+  "tipo": "Trabalho",
+  "descricao": "Bolsista (2007–2008).",
+  "link": ""
+ },
+ {
+  "ano": 2009,
+  "titulo": "Bolsista em design gráfico e web design",
+  "area": "Design",
+  "tipo": "Trabalho",
+  "descricao": "2009–2011.",
+  "link": ""
+ },
+ {
+  "ano": 2009,
+  "titulo": "Cofunda o qUALQUER qUOLETIVO",
+  "area": "Artes visuais",
+  "tipo": "Coletivo",
+  "descricao": "Com Wellington Romário: intervenções urbanas, cinema de improviso, performances de rua e rituais.",
+  "link": ""
+ },
+ {
+  "ano": 2009,
+  "titulo": "ENEARTE — Habitar-TE",
+  "area": "Formação e pesquisa",
+  "tipo": "Encontro",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2010,
+  "titulo": "A Vaga, de Danielle Fonseca",
+  "area": "Audiovisual",
+  "tipo": "Filme",
+  "descricao": "Edição do filme.",
+  "link": ""
+ },
+ {
+  "ano": 2010,
+  "titulo": "Estações Emocionais",
+  "area": "Audiovisual",
+  "tipo": "Computação gráfica",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2010,
+  "titulo": "Festival Paralelo 0º de Dança do Pará",
+  "area": "Audiovisual",
+  "tipo": "Computação gráfica",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2010,
+  "titulo": "FUGA",
+  "area": "Artes visuais",
+  "tipo": "Gravura",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2010,
+  "titulo": "ARTMOV Belém",
+  "area": "Produção cultural",
+  "tipo": "Organização",
+  "descricao": "Organização do festival.",
+  "link": ""
+ },
+ {
+  "ano": 2010,
+  "titulo": "Programa de extensão Territórios Híbridos — UFPA",
+  "area": "Formação e pesquisa",
+  "tipo": "Extensão",
+  "descricao": "2010–2011.",
+  "link": ""
+ },
+ {
+  "ano": 2011,
+  "titulo": "Videomapping do show Lu Guedes Eletrorquestra",
+  "area": "Música e shows",
+  "tipo": "Videomapping",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2011,
+  "titulo": "Polichinello 13",
+  "area": "Design",
+  "tipo": "Editoração",
+  "descricao": "Com R. K. Carvalho.",
+  "link": ""
+ },
+ {
+  "ano": 2011,
+  "titulo": "ñ — Salão Primeiros Passos CCBEU",
+  "area": "Artes visuais",
+  "tipo": "Instalação",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2011,
+  "titulo": "Spinoza e TravaCarne — Mídia Cidadã",
+  "area": "Artes visuais",
+  "tipo": "Performance",
+  "descricao": "Com Wellington Romário.",
+  "link": ""
+ },
+ {
+  "ano": 2011,
+  "titulo": "DIluidades e Networked Hacklab",
+  "area": "Produção cultural",
+  "tipo": "Organização",
+  "descricao": "Organização dos festivais.",
+  "link": ""
+ },
+ {
+  "ano": 2011,
+  "titulo": "Mesas: Narrativas Discentes, Coletivos de Tecnologia Social, MIVA",
+  "area": "Formação e pesquisa",
+  "tipo": "Mesa",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2012,
+  "titulo": "Spinario — III Prêmio Diário Contemporâneo de Fotografia",
+  "area": "Prêmios",
+  "tipo": "Prêmio",
+  "descricao": "Vídeo-fotografia vencedora do Prêmio Diário do Pará. Acervo da Casa das 11 Janelas e do Museu da UFPA.",
+  "link": "https://www.youtube.com/watch?v=KMvOnR_vCzg"
+ },
+ {
+  "ano": 2012,
+  "titulo": "Vote-Se — Amazônia: Lugar da Experiência",
+  "area": "Artes visuais",
+  "tipo": "Intervenção urbana",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2012,
+  "titulo": "ENTRESILHAS",
+  "area": "Audiovisual",
+  "tipo": "Filme",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2012,
+  "titulo": "Ficção — Salão SESC Universitário",
+  "area": "Artes visuais",
+  "tipo": "Instalação",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2012,
+  "titulo": "Pretexto — Salão Primeiros Passos",
+  "area": "Artes visuais",
+  "tipo": "Gravura",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2012,
+  "titulo": "MapAzônia e Dossiê: por uma cartografia crítica da Amazônia",
+  "area": "Design",
+  "tipo": "Projeto gráfico",
+  "descricao": "Mapas colaborativos e projeto gráfico do dossiê.",
+  "link": ""
+ },
+ {
+  "ano": 2012,
+  "titulo": "Oficinas de VJativismo e de mapas colaborativos",
+  "area": "Formação e pesquisa",
+  "tipo": "Oficina",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2012,
+  "titulo": "Neo Cabano — Revista RECIBO (Recife)",
+  "area": "Artes visuais",
+  "tipo": "Publicação",
+  "descricao": "Com o qUALQUER qUOLETIVO.",
+  "link": ""
+ },
+ {
+  "ano": 2013,
+  "titulo": "Eufêmero — III Prêmio Xumucuís de Arte Digital",
+  "area": "Prêmios",
+  "tipo": "Prêmio",
+  "descricao": "Vídeo premiado.",
+  "link": "https://www.youtube.com/watch?v=1kbl2ib9GdI"
+ },
+ {
+  "ano": 2013,
+  "titulo": "Órbitas — exposição Solidão Essencial",
+  "area": "Artes visuais",
+  "tipo": "Vídeo",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2013,
+  "titulo": "Entresilhas — residência artística Funarte",
+  "area": "Artes visuais",
+  "tipo": "Residência",
+  "descricao": "",
+  "link": "https://www.youtube.com/watch?v=Oo7RBifQirA"
+ },
+ {
+  "ano": 2013,
+  "titulo": "Festival Amazônia Mapping",
+  "area": "Produção cultural",
+  "tipo": "Organização",
+  "descricao": "Coorganização; designer gráfico e web designer.",
+  "link": ""
+ },
+ {
+  "ano": 2013,
+  "titulo": "DVD Papim — Vídeo Arte no Pará",
+  "area": "Design",
+  "tipo": "Editoração",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2013,
+  "titulo": "Exposição NAS ILHAS",
+  "area": "Produção cultural",
+  "tipo": "Organização",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2013,
+  "titulo": "Programa COROATÁ de economia solidária",
+  "area": "Produção cultural",
+  "tipo": "Coordenação",
+  "descricao": "2013–2014.",
+  "link": ""
+ },
+ {
+  "ano": 2014,
+  "titulo": "MapAzônia no catálogo da 31ª Bienal de São Paulo",
+  "area": "Prêmios",
+  "tipo": "Publicação",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2014,
+  "titulo": "Artigo na ANPAP, Belo Horizonte",
+  "area": "Formação e pesquisa",
+  "tipo": "Publicação",
+  "descricao": "Com Ana Cláudia Leão.",
+  "link": ""
+ },
+ {
+  "ano": 2014,
+  "titulo": "Navs e Paisagens, de Cláudia Leão",
+  "area": "Audiovisual",
+  "tipo": "Filme",
+  "descricao": "Finalização de edição e trilha.",
+  "link": ""
+ },
+ {
+  "ano": 2014,
+  "titulo": "Spinario — Sobre Territórios e Escritas Contemporâneas",
+  "area": "Artes visuais",
+  "tipo": "Performance",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2014,
+  "titulo": "Discos de Mestre Solano e DVD Mestre Vieira 50 Anos de Guitarrada",
+  "area": "Design",
+  "tipo": "Capa",
+  "descricao": "Projeto gráfico e diagramação.",
+  "link": ""
+ },
+ {
+  "ano": 2015,
+  "titulo": "Arte Pará 2015 — Centopeia / ocupação neo-cabana",
+  "area": "Artes visuais",
+  "tipo": "Exposição",
+  "descricao": "Com o qUALQUER qUOLETIVO.",
+  "link": ""
+ },
+ {
+  "ano": 2015,
+  "titulo": "Alastramento — Ateliê 397, São Paulo",
+  "area": "Artes visuais",
+  "tipo": "Exposição",
+  "descricao": "Curadoria de Camila Fialho e Véronique Isabelle (Rede Nacional Funarte). Instalação MATA KURY, com Wellington Romário.",
+  "link": ""
+ },
+ {
+  "ano": 2015,
+  "titulo": "Mensagens Sonoras, de Paulo Meira",
+  "area": "Audiovisual",
+  "tipo": "Filme",
+  "descricao": "Performer e editor (Vale do Catimbau, PE).",
+  "link": ""
+ },
+ {
+  "ano": 2015,
+  "titulo": "Aperte F5: Ativismo Cultural e Produção de Guerrilha",
+  "area": "Formação e pesquisa",
+  "tipo": "Encontro",
+  "descricao": "Rio de Janeiro.",
+  "link": ""
+ },
+ {
+  "ano": 2015,
+  "titulo": "CD de Manoel Cordeiro · web design da Da Tribu",
+  "area": "Design",
+  "tipo": "Capa",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2016,
+  "titulo": "Spinario na mostra Amazonian Video Art — CCA Glasgow",
+  "area": "Artes visuais",
+  "tipo": "Exposição",
+  "descricao": "Escócia.",
+  "link": ""
+ },
+ {
+  "ano": 2016,
+  "titulo": "Palco VJ — Virada Cultural SP",
+  "area": "Música e shows",
+  "tipo": "VJ",
+  "descricao": "Projeção nos shows de Marina Lima e Strobo, com Layse Almada.",
+  "link": ""
+ },
+ {
+  "ano": 2016,
+  "titulo": "Skol Music no Lollapalooza — Jaloo ao vivo",
+  "area": "Audiovisual",
+  "tipo": "Edição",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2016,
+  "titulo": "Identidade visual do espetáculo Trunfo",
+  "area": "Design",
+  "tipo": "Identidade visual",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2016,
+  "titulo": "Festival Amazônia Mapping — organização e oficina",
+  "area": "Produção cultural",
+  "tipo": "Organização",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2016,
+  "titulo": "Trânsitos (UFAC) e Registros Permeáveis (UFPA)",
+  "area": "Formação e pesquisa",
+  "tipo": "Encontro",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2017,
+  "titulo": "Ypú — Olho d'água, exposição individual",
+  "area": "Artes visuais",
+  "tipo": "Exposição",
+  "descricao": "Casa das Artes. Resultado da Bolsa SEIVA, Fundação Cultural do Pará.",
+  "link": ""
+ },
+ {
+  "ano": 2017,
+  "titulo": "Bolsa SEIVA — Fundação Cultural do Pará",
+  "area": "Prêmios",
+  "tipo": "Bolsa",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2017,
+  "titulo": "A.M.D.A., de Paulo Meira",
+  "area": "Audiovisual",
+  "tipo": "Filme",
+  "descricao": "Edição e trilha.",
+  "link": ""
+ },
+ {
+  "ano": 2017,
+  "titulo": "Psica Festival — mesa Pós-Cinema",
+  "area": "Formação e pesquisa",
+  "tipo": "Mesa",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2017,
+  "titulo": "Festival Amazônia Mapping — laboratório",
+  "area": "Produção cultural",
+  "tipo": "Oficina",
+  "descricao": "Com o qUALQUER qUOLETIVO.",
+  "link": ""
+ },
+ {
+  "ano": 2018,
+  "titulo": "A Queda do Céu — VOID, cap. II",
+  "area": "Audiovisual",
+  "tipo": "Série",
+  "descricao": "Roteiro e pesquisa.",
+  "link": "https://www.youtube.com/watch?v=7AkTaiX9lu0"
+ },
+ {
+  "ano": 2018,
+  "titulo": "kaoskalmo — revista VOID #8",
+  "area": "Artes visuais",
+  "tipo": "Publicação",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2018,
+  "titulo": "Exposição S/ Título — Casa das Onze Janelas",
+  "area": "Artes visuais",
+  "tipo": "Exposição",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2018,
+  "titulo": "Seminário Povos Tradicionais do Xingu (Altamira)",
+  "area": "Produção cultural",
+  "tipo": "Organização",
+  "descricao": "Organização e rádio.",
+  "link": ""
+ },
+ {
+  "ano": 2018,
+  "titulo": "Web design da Rede de Espaços Artísticos",
+  "area": "Design",
+  "tipo": "Web design",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2019,
+  "titulo": "Gaby Amarantos — Cachaça de Jambu e Ilha do Marajó",
+  "area": "Audiovisual",
+  "tipo": "Clipe",
+  "descricao": "Codireção com Gareth Jones; direção artística, roteiro, edição e identidade visual. Lançados em junho de 2019 pela Deckdisc.",
+  "link": "https://www.youtube.com/watch?v=kMDsrvrOcMM"
+ },
+ {
+  "ano": 2019,
+  "titulo": "ÖUS — Gato Preto",
+  "area": "Audiovisual",
+  "tipo": "Direção de arte",
+  "descricao": "Primeiro filme de skate da marca, lançado em 25 de agosto de 2019.",
+  "link": "https://www.youtube.com/watch?v=ufpobsz6l6M"
+ },
+ {
+  "ano": 2019,
+  "titulo": "Lucas Guimarães — disco Valente",
+  "area": "Design",
+  "tipo": "Capa",
+  "descricao": "Projeto gráfico e identidade visual, com ilustrações de Kiko Dinucci.",
+  "link": ""
+ },
+ {
+  "ano": 2021,
+  "titulo": "Gaby Amarantos — Purakê",
+  "area": "Música e shows",
+  "tipo": "Visualizer",
+  "descricao": "Visualizers do álbum.",
+  "link": "https://www.youtube.com/watch?v=VMCKQ74E1mY"
+ },
+ {
+  "ano": 2021,
+  "titulo": "Gaby Amarantos e Liniker — Amor Pra Recordar",
+  "area": "Audiovisual",
+  "tipo": "Direção de arte",
+  "descricao": "Conceitos amazônicos, pesquisa, elenco e locação. Lançado em 19 de agosto de 2021.",
+  "link": "https://www.youtube.com/watch?v=qcK5MJEktLc"
+ },
+ {
+  "ano": 2022,
+  "titulo": "Bando Mastodontes — Ciranda Celestial (realidade aumentada)",
+  "area": "Música e shows",
+  "tipo": "3D e imersivo",
+  "descricao": "Ambiente 3D da audição em realidade aumentada, lançada em 22 de abril de 2022 (Natura Musical). Identidade visual.",
+  "link": "https://bandomastodontes.com/audicao-exclusiva/"
+ },
+ {
+  "ano": 2022,
+  "titulo": "Bando Mastodontes — clipe Ciranda Celestial",
+  "area": "Audiovisual",
+  "tipo": "Clipe",
+  "descricao": "Direção. Lançado em 21 de dezembro de 2022.",
+  "link": ""
+ },
+ {
+  "ano": 2022,
+  "titulo": "Luísa e os Alquimistas — Elixir",
+  "area": "Música e shows",
+  "tipo": "Visualizer",
+  "descricao": "Visualizers e álbum visual, lançado em 23 de setembro de 2022.",
+  "link": "https://www.youtube.com/watch?v=dFcZtCbDVGY"
+ },
+ {
+  "ano": 2022,
+  "titulo": "Rock in Rio 2022 — Portal Natura",
+  "area": "Audiovisual",
+  "tipo": "Ativação",
+  "descricao": "Direção, roteiro, conceito, edição e finalização da videoinstalação.",
+  "link": "https://www.youtube.com/watch?v=mIWbmcAoPrI"
+ },
+ {
+  "ano": 2022,
+  "titulo": "Gaby Amarantos — TECNOSHOW",
+  "area": "Design",
+  "tipo": "Capa",
+  "descricao": "Capa e visualizers do álbum, relançado no fim de 2022.",
+  "link": "https://www.youtube.com/watch?v=08fWpogfbeM"
+ },
+ {
+  "ano": 2023,
+  "titulo": "Gaby Amarantos — Xirley (Remixada na Calcinha)",
+  "area": "Audiovisual",
+  "tipo": "Visualizer",
+  "descricao": "Direção geral, motion e roteiro.",
+  "link": "https://www.youtube.com/watch?v=bLLgEDY13WU"
+ },
+ {
+  "ano": 2023,
+  "titulo": "MVF 2023 — Melhor Visualizer (Xirley)",
+  "area": "Prêmios",
+  "tipo": "Prêmio",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2023,
+  "titulo": "Gaby Amarantos — Pirarucool",
+  "area": "Design",
+  "tipo": "Capa",
+  "descricao": "Capa e visualizers do EP, com Heijy Okada. Outubro de 2023.",
+  "link": "https://www.youtube.com/watch?v=LPX66WnoZW4"
+ },
+ {
+  "ano": 2023,
+  "titulo": "Trio Manari no Festival Amazônia Mapping",
+  "area": "Música e shows",
+  "tipo": "VJ",
+  "descricao": "Visuais do show.",
+  "link": "https://www.youtube.com/watch?v=lRcusRCG2XI"
+ },
+ {
+  "ano": 2023,
+  "titulo": "Grammy Latino — TECNOSHOW (capa)",
+  "area": "Prêmios",
+  "tipo": "Prêmio",
+  "descricao": "Melhor Álbum de Raízes em Língua Portuguesa, 16 de novembro de 2023.",
+  "link": ""
+ },
+ {
+  "ano": 2024,
+  "titulo": "LEOA — Malokera",
+  "area": "Audiovisual",
+  "tipo": "Clipe",
+  "descricao": "Codireção com Larinha Dantas e roteiro. Selecionado pela Mostra Curta.",
+  "link": ""
+ },
+ {
+  "ano": 2025,
+  "titulo": "Gaby Amarantos — era Rock Doido",
+  "area": "Música e shows",
+  "tipo": "Direção criativa",
+  "descricao": "Codireção criativa; design, motion, colorização e montagem do filme (lançado em 28 de agosto de 2025).",
+  "link": ""
+ },
+ {
+  "ano": 2025,
+  "titulo": "MVF 2025 — Melhor Videoclipe (júri) e Figurino (Rock Doido)",
+  "area": "Prêmios",
+  "tipo": "Prêmio",
+  "descricao": "",
+  "link": ""
+ },
+ {
+  "ano": 2025,
+  "titulo": "Antônio Odisseia, de Thales Banzai",
+  "area": "Audiovisual",
+  "tipo": "Direção de arte",
+  "descricao": "Longa-metragem, coprodução Brasil–EUA.",
+  "link": ""
+ },
+ {
+  "ano": 2026,
+  "titulo": "Antônio Odisseia — Slamdance Film Festival",
+  "area": "Audiovisual",
+  "tipo": "Estreia",
+  "descricao": "Estreia mundial em fevereiro de 2026; Costa Leste no Brooklyn Film Festival.",
+  "link": ""
+ },
+ {
+  "ano": 0,
+  "titulo": "Visuais de shows: Gaby Amarantos, Dona Onete, Gang do Eletro, Felix Robatto e outros",
+  "area": "Música e shows",
+  "tipo": "VJ",
+  "descricao": "Também Luísa e os Alquimistas, Viviane Batidão, Felipe Cordeiro, LEOA, Dusouto e Taj Ma House.",
+  "link": ""
+ },
+ {
+  "ano": 0,
+  "titulo": "Festival LED (Globo), Psica e Lambateria",
+  "area": "Música e shows",
+  "tipo": "VJ",
+  "descricao": "Direção visual e VJ.",
+  "link": ""
+ },
+ {
+  "ano": 0,
+  "titulo": "Lollapalooza Chile e Argentina",
+  "area": "Audiovisual",
+  "tipo": "Ativação",
+  "descricao": "Ativações audiovisuais.",
+  "link": ""
+ },
+ {
+  "ano": 0,
+  "titulo": "Brega Night Dance Clube",
+  "area": "Audiovisual",
+  "tipo": "Direção de arte",
+  "descricao": "Direção de arte e 3D.",
+  "link": "https://www.youtube.com/watch?v=a2aPHHPnCig"
+ },
+ {
+  "ano": 0,
+  "titulo": "Da Tribu — O Futuro É Coletivo",
+  "area": "Design",
+  "tipo": "3D e imersivo",
+  "descricao": "Exposição digital.",
+  "link": "https://datribu.com/o-futuro-e-coletivo/"
+ }
+]

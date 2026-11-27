@@ -1,0 +1,786 @@
+[
+  {
+    "titulo": "Rock Doido — O Filme",
+    "artista": "Gaby Amarantos",
+    "ano": 2025,
+    "era": "agora",
+    "nivel": "destaque",
+    "areas": [
+      "Direção criativa",
+      "Motion",
+      "Montagem",
+      "Videoclipe",
+      "Visuais"
+    ],
+    "funcao": "Codireção criativa da era Rock Doido · design, motion graphics, colorização e montagem do filme (com Naré e Guilherme Takshy)",
+    "descricao": "Álbum de 22 faixas e filme de 21 minutos, gravados em Belém como uma noite de aparelhagem sem cortes. Lançados em 28 de agosto de 2025.",
+    "premios": [
+      "MVF 2025 · Melhor Videoclipe (júri)",
+      "MVF 2025 · Figurino"
+    ],
+    "videos": [],
+    "link": "",
+    "imagem": "",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "TECNOSHOW",
+    "artista": "Gaby Amarantos",
+    "ano": 2022,
+    "era": "agora",
+    "nivel": "destaque",
+    "areas": [
+      "Capa e design",
+      "Visualizer",
+      "Visuais"
+    ],
+    "funcao": "Capa e visualizers do álbum",
+    "descricao": "Álbum de tecnobrega relançado no fim de 2022. Em 16 de novembro de 2023, venceu o Grammy Latino em Sevilha.",
+    "premios": [
+      "Grammy Latino 2023 · Melhor Álbum de Raízes em Língua Portuguesa"
+    ],
+    "videos": [
+      {
+        "titulo": "Visualizers",
+        "url": "https://www.youtube.com/watch?v=08fWpogfbeM"
+      }
+    ],
+    "link": "",
+    "imagem": "media/capa-tecnoshow.jpg",
+    "imagem_hover": "",
+    "blocos": [
+      {
+        "tipo": "texto",
+        "titulo": "Sobre a capa",
+        "texto": "A capa traduz o tecnobrega em imagem: brilho de aparelhagem, cor de festa de periferia e a presença de Gaby no centro.\n\nOs visualizers seguem a mesma linguagem, faixa a faixa.",
+        "url": "",
+        "imagens": []
+      },
+      {
+        "tipo": "galeria",
+        "titulo": "Imagens",
+        "texto": "",
+        "url": "",
+        "imagens": [
+          "media/capa-tecnoshow.jpg",
+          "media/lucas-dj.jpg"
+        ]
+      },
+      {
+        "tipo": "ficha",
+        "titulo": "Ficha técnica",
+        "texto": "Artista: Gaby Amarantos\nCapa e visualizers: Lucas Mariano\nPrêmio: Grammy Latino 2023",
+        "url": "",
+        "imagens": []
+      }
+    ]
+  },
+  {
+    "titulo": "Pirarucool + Xirley (Remixada na Calcinha)",
+    "artista": "Gaby Amarantos part. Majur, Johnny Hooker e MGZD",
+    "ano": 2023,
+    "era": "agora",
+    "nivel": "destaque",
+    "areas": [
+      "Visualizer",
+      "Direção",
+      "Motion",
+      "Capa e design",
+      "Videoclipe",
+      "Visuais"
+    ],
+    "funcao": "Capa e visualizers do EP, com Heijy Okada · direção geral, motion e roteiro do visualizer de Xirley",
+    "descricao": "EP lançado em outubro de 2023. O visualizer do remix de Xirley foi eleito o melhor do ano no Music Video Festival.",
+    "premios": [
+      "MVF 2023 · Melhor Visualizer"
+    ],
+    "videos": [
+      {
+        "titulo": "Xirley (Remixada na Calcinha)",
+        "url": "https://www.youtube.com/watch?v=bLLgEDY13WU"
+      },
+      {
+        "titulo": "Pirarucool — EP completo",
+        "url": "https://www.youtube.com/watch?v=LPX66WnoZW4"
+      }
+    ],
+    "link": "",
+    "imagem": "media/capa-pirarucool.jpg",
+    "imagem_hover": "",
+    "blocos": [
+      {
+        "tipo": "ficha",
+        "titulo": "Ficha técnica",
+        "texto": "Artista: Gaby Amarantos\nCapa e visualizers: Lucas Mariano e Heijy Okada\nDireção, motion e roteiro de Xirley: Lucas Mariano\nPrêmio: MVF 2023 · Melhor Visualizer",
+        "url": "",
+        "imagens": []
+      },
+      {
+        "tipo": "citacao",
+        "titulo": "",
+        "texto": "Melhor Visualizer do ano no Music Video Festival.",
+        "url": "MVF 2023",
+        "imagens": []
+      }
+    ]
+  },
+  {
+    "titulo": "Ilha do Marajó + Cachaça de Jambu",
+    "artista": "Gaby Amarantos part. Mestre Verequete, Waldo Squash e Maderito",
+    "ano": 2019,
+    "era": "agora",
+    "nivel": "destaque",
+    "areas": [
+      "Direção",
+      "Direção de arte",
+      "Videoclipe",
+      "Performance"
+    ],
+    "funcao": "Codireção com Gareth Jones (e Luan Rodrigues em Cachaça de Jambu) · direção artística, roteiro, edição, design gráfico e identidade visual",
+    "descricao": "Dois clipes que formam um projeto único, lançados em junho de 2019 pela Deckdisc. Figurinos inspirados nas periferias de Belém e nas festas de aparelhagem. Ilha do Marajó é uma releitura eletrônica do carimbó de Mestre Verequete, com a voz dele.",
+    "premios": [],
+    "videos": [
+      {
+        "titulo": "Ilha do Marajó (Gira a Saia)",
+        "url": "https://www.youtube.com/watch?v=kMDsrvrOcMM"
+      },
+      {
+        "titulo": "Cachaça de Jambu",
+        "url": "https://www.youtube.com/watch?v=6dSaL9uTxkI"
+      }
+    ],
+    "link": "",
+    "imagem": "",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Portal Natura — Rock in Rio",
+    "artista": "Natura",
+    "ano": 2022,
+    "era": "agora",
+    "nivel": "destaque",
+    "areas": [
+      "Marca",
+      "Tecnologias imersivas",
+      "Direção",
+      "Visuais",
+      "Festivais"
+    ],
+    "funcao": "Direção, roteiro, conceito, edição e finalização da videoinstalação",
+    "descricao": "Videoinstalação imersiva da Natura no Rock in Rio 2022.",
+    "premios": [],
+    "videos": [
+      {
+        "titulo": "Portal Natura",
+        "url": "https://www.youtube.com/watch?v=mIWbmcAoPrI"
+      }
+    ],
+    "link": "",
+    "imagem": "",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Antônio Odisseia",
+    "artista": "Thales Banzai",
+    "ano": 2025,
+    "era": "agora",
+    "nivel": "destaque",
+    "areas": [
+      "Direção de arte",
+      "Cenografia",
+      "Cinema"
+    ],
+    "funcao": "Direção de arte do longa-metragem",
+    "descricao": "Primeiro longa de Thales Banzai, coprodução Brasil–EUA de 105 minutos, com trilha de Kiko Dinucci e cordas de Arthur Verocai. Estreia mundial no Slamdance Film Festival, em fevereiro de 2026.",
+    "premios": [],
+    "videos": [],
+    "link": "",
+    "imagem": "",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Malokera",
+    "artista": "LEOA",
+    "ano": 2024,
+    "era": "agora",
+    "nivel": "lista",
+    "areas": [
+      "Direção",
+      "Videoclipe"
+    ],
+    "funcao": "Codireção com Larinha Dantas e construção artística do roteiro",
+    "descricao": "Clipe gravado em Natal (RN), com equipe quase toda de mulheres e pessoas LGBTQIA+ do Norte e do Nordeste.",
+    "premios": [
+      "Seleção Mostra Curta"
+    ],
+    "videos": [],
+    "link": "",
+    "imagem": "",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Trio Manari no Amazônia Mapping",
+    "artista": "Trio Manari",
+    "ano": 2023,
+    "era": "agora",
+    "nivel": "lista",
+    "areas": [
+      "VJ",
+      "Visuais",
+      "Festivais",
+      "Mapping"
+    ],
+    "funcao": "Visuais do show",
+    "descricao": "Visuais ao vivo para o show do Trio Manari no Festival Amazônia Mapping, em Belém.",
+    "premios": [],
+    "videos": [
+      {
+        "titulo": "Show",
+        "url": "https://www.youtube.com/watch?v=lRcusRCG2XI"
+      }
+    ],
+    "link": "",
+    "imagem": "",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Ciranda Celestial",
+    "artista": "Bando Mastodontes",
+    "ano": 2022,
+    "era": "agora",
+    "nivel": "lista",
+    "areas": [
+      "Direção",
+      "3D",
+      "Tecnologias imersivas",
+      "Capa e design",
+      "Videoclipe"
+    ],
+    "funcao": "Direção do clipe · ambiente 3D da audição em realidade aumentada · identidade visual",
+    "descricao": "A audição em realidade aumentada saiu em abril de 2022, pelo Natura Musical. O clipe, lançado em 21 de dezembro, tem registros da produção do disco, a Marambaia e a grande ciranda no Casarão do Boneco.",
+    "premios": [],
+    "videos": [],
+    "link": "https://bandomastodontes.com/audicao-exclusiva/",
+    "imagem": "",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Elixir",
+    "artista": "Luísa e os Alquimistas",
+    "ano": 2022,
+    "era": "agora",
+    "nivel": "lista",
+    "areas": [
+      "Visualizer",
+      "Motion",
+      "Visuais"
+    ],
+    "funcao": "Visualizers e álbum visual",
+    "descricao": "Quarto disco da banda potiguar, lançado em 23 de setembro de 2022.",
+    "premios": [],
+    "videos": [
+      {
+        "titulo": "Visualizers",
+        "url": "https://www.youtube.com/watch?v=dFcZtCbDVGY"
+      },
+      {
+        "titulo": "Álbum completo",
+        "url": "https://www.youtube.com/watch?v=66Pke8ukWR4"
+      }
+    ],
+    "link": "",
+    "imagem": "media/capa-elixir.jpg",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Purakê + Amor Pra Recordar",
+    "artista": "Gaby Amarantos e Liniker",
+    "ano": 2021,
+    "era": "agora",
+    "nivel": "lista",
+    "areas": [
+      "Visualizer",
+      "Direção de arte",
+      "Videoclipe",
+      "Visuais"
+    ],
+    "funcao": "Visualizers do álbum Purakê · conceitos amazônicos, pesquisa, elenco e locação do clipe Amor Pra Recordar",
+    "descricao": "O clipe, gravado em Belém e São Paulo, saiu em 19 de agosto de 2021.",
+    "premios": [],
+    "videos": [
+      {
+        "titulo": "Purakê — visualizers",
+        "url": "https://www.youtube.com/watch?v=VMCKQ74E1mY"
+      },
+      {
+        "titulo": "Amor Pra Recordar",
+        "url": "https://www.youtube.com/watch?v=qcK5MJEktLc"
+      }
+    ],
+    "link": "",
+    "imagem": "media/capa-purake.jpg",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Festival LED, Psica e Lambateria",
+    "artista": "Festivais",
+    "ano": 0,
+    "era": "agora",
+    "nivel": "lista",
+    "areas": [
+      "VJ",
+      "Visuais",
+      "Festivais"
+    ],
+    "funcao": "Direção visual e VJ",
+    "descricao": "Direção visual e VJ em festivais do Pará e do país.",
+    "premios": [],
+    "videos": [],
+    "link": "",
+    "imagem": "media/lucas-dj.jpg",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Gato Preto",
+    "artista": "ÖUS",
+    "ano": 2019,
+    "era": "agora",
+    "nivel": "lista",
+    "areas": [
+      "Direção de arte",
+      "Marca",
+      "Cinema"
+    ],
+    "funcao": "Direção de arte",
+    "descricao": "Primeiro filme de skate da ÖUS, lançado em 25 de agosto de 2019, com direção de Thales Banzai e narração de Rodrigo OGI.",
+    "premios": [],
+    "videos": [
+      {
+        "titulo": "Gato Preto",
+        "url": "https://www.youtube.com/watch?v=ufpobsz6l6M"
+      }
+    ],
+    "link": "",
+    "imagem": "",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Valente",
+    "artista": "Lucas Guimarães",
+    "ano": 2019,
+    "era": "agora",
+    "nivel": "arquivo",
+    "areas": [
+      "Capa e design"
+    ],
+    "funcao": "Projeto gráfico e identidade visual do disco",
+    "descricao": "Disco com ilustrações de Kiko Dinucci.",
+    "premios": [],
+    "videos": [],
+    "link": "",
+    "imagem": "",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Brega Night Dance Clube",
+    "artista": "",
+    "ano": 0,
+    "era": "agora",
+    "nivel": "arquivo",
+    "areas": [
+      "Direção de arte",
+      "3D",
+      "Visuais"
+    ],
+    "funcao": "Direção de arte e 3D",
+    "descricao": "",
+    "premios": [],
+    "videos": [
+      {
+        "titulo": "Vídeo",
+        "url": "https://www.youtube.com/watch?v=a2aPHHPnCig"
+      }
+    ],
+    "link": "",
+    "imagem": "",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "O Futuro É Coletivo",
+    "artista": "Da Tribu",
+    "ano": 0,
+    "era": "agora",
+    "nivel": "arquivo",
+    "areas": [
+      "3D",
+      "Tecnologias imersivas"
+    ],
+    "funcao": "Exposição digital",
+    "descricao": "",
+    "premios": [],
+    "videos": [],
+    "link": "https://datribu.com/o-futuro-e-coletivo/",
+    "imagem": "",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Lollapalooza Chile e Argentina",
+    "artista": "Ativações",
+    "ano": 0,
+    "era": "agora",
+    "nivel": "arquivo",
+    "areas": [
+      "Marca",
+      "Festivais",
+      "Visuais"
+    ],
+    "funcao": "Ativações audiovisuais",
+    "descricao": "",
+    "premios": [],
+    "videos": [],
+    "link": "",
+    "imagem": "",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Spinario",
+    "artista": "Vídeo-fotografia",
+    "ano": 2012,
+    "era": "origem",
+    "nivel": "lista",
+    "areas": [
+      "Arte",
+      "Performance",
+      "Exposições",
+      "Videoarte"
+    ],
+    "funcao": "Vídeo-fotografia",
+    "descricao": "Está no acervo da Casa das 11 Janelas e do Museu da UFPA. Em 2016, foi exibido na mostra Amazonian Video Art, no CCA Glasgow (Escócia).",
+    "premios": [
+      "Prêmio Diário Contemporâneo de Fotografia 2012"
+    ],
+    "videos": [
+      {
+        "titulo": "Spinario",
+        "url": "https://www.youtube.com/watch?v=KMvOnR_vCzg"
+      }
+    ],
+    "link": "",
+    "imagem": "media/origem-amazonian-video-art.jpg",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "MapAzônia",
+    "artista": "Dossiê: por uma cartografia crítica da Amazônia",
+    "ano": 2012,
+    "era": "origem",
+    "nivel": "lista",
+    "areas": [
+      "Arte",
+      "Capa e design",
+      "Exposições"
+    ],
+    "funcao": "Mapas colaborativos e projeto gráfico",
+    "descricao": "Criado em 2012, entrou no catálogo da 31ª Bienal de São Paulo em 2014.",
+    "premios": [
+      "31ª Bienal de São Paulo (catálogo)"
+    ],
+    "videos": [],
+    "link": "",
+    "imagem": "media/origem-mapas.jpg",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Eufêmero",
+    "artista": "Videoarte",
+    "ano": 2013,
+    "era": "origem",
+    "nivel": "lista",
+    "areas": [
+      "Arte",
+      "Videoarte"
+    ],
+    "funcao": "Vídeo",
+    "descricao": "",
+    "premios": [
+      "III Prêmio Xumucuís de Arte Digital"
+    ],
+    "videos": [
+      {
+        "titulo": "Eufêmero",
+        "url": "https://www.youtube.com/watch?v=1kbl2ib9GdI"
+      }
+    ],
+    "link": "",
+    "imagem": "",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Entresilhas",
+    "artista": "Residência Funarte",
+    "ano": 2013,
+    "era": "origem",
+    "nivel": "lista",
+    "areas": [
+      "Arte",
+      "Videoarte",
+      "Performance"
+    ],
+    "funcao": "Filme e residência artística",
+    "descricao": "",
+    "premios": [],
+    "videos": [
+      {
+        "titulo": "Entresilhas",
+        "url": "https://www.youtube.com/watch?v=Oo7RBifQirA"
+      }
+    ],
+    "link": "",
+    "imagem": "",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Alastramento",
+    "artista": "Ateliê 397, São Paulo",
+    "ano": 2015,
+    "era": "origem",
+    "nivel": "lista",
+    "areas": [
+      "Arte",
+      "Cenografia",
+      "Exposições",
+      "Performance"
+    ],
+    "funcao": "Instalação MATA KURY, com Wellington Romário, e ações performáticas",
+    "descricao": "Aproximações possíveis Belém x São Paulo, com curadoria de Camila Fialho e Véronique Isabelle, pela Rede Nacional Funarte.",
+    "premios": [],
+    "videos": [],
+    "link": "",
+    "imagem": "",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Palco VJ — Virada Cultural SP",
+    "artista": "Marina Lima e Strobo",
+    "ano": 2016,
+    "era": "origem",
+    "nivel": "lista",
+    "areas": [
+      "VJ",
+      "Mapping",
+      "Festivais"
+    ],
+    "funcao": "Projeção e videomapping, com Layse Almada",
+    "descricao": "",
+    "premios": [],
+    "videos": [],
+    "link": "",
+    "imagem": "",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Registros Permeáveis",
+    "artista": "qUALQUER qUOLETIVO",
+    "ano": 2016,
+    "era": "origem",
+    "nivel": "lista",
+    "areas": [
+      "Arte",
+      "Performance"
+    ],
+    "funcao": "Fala de artistas e performance",
+    "descricao": "Encontro na UFPA com o coletivo que Lucas fundou em 2009 com Wellington Romário.",
+    "premios": [],
+    "videos": [],
+    "link": "",
+    "imagem": "media/origem-registros-permeaveis.jpg",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Ypú — Olho d'água",
+    "artista": "Exposição individual",
+    "ano": 2017,
+    "era": "origem",
+    "nivel": "lista",
+    "areas": [
+      "Arte",
+      "Exposições",
+      "Performance",
+      "Videoarte"
+    ],
+    "funcao": "Vídeos, objetos, instalações e performance",
+    "descricao": "Exposição individual na Casa das Artes.",
+    "premios": [
+      "Bolsa SEIVA 2017"
+    ],
+    "videos": [],
+    "link": "",
+    "imagem": "",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "S/ Título",
+    "artista": "Casa das Onze Janelas",
+    "ano": 2018,
+    "era": "origem",
+    "nivel": "lista",
+    "areas": [
+      "Arte",
+      "Exposições"
+    ],
+    "funcao": "Exposição coletiva",
+    "descricao": "",
+    "premios": [],
+    "videos": [],
+    "link": "",
+    "imagem": "media/origem-sem-titulo.jpg",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "A Queda do Céu",
+    "artista": "VOID — Aquilo que os Jovens Chamam de Música, cap. II",
+    "ano": 2018,
+    "era": "origem",
+    "nivel": "lista",
+    "areas": [
+      "Direção",
+      "Cinema"
+    ],
+    "funcao": "Roteiro, pesquisa, elenco e locação",
+    "descricao": "",
+    "premios": [],
+    "videos": [
+      {
+        "titulo": "Episódio",
+        "url": "https://www.youtube.com/watch?v=7AkTaiX9lu0"
+      }
+    ],
+    "link": "",
+    "imagem": "",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Igapó",
+    "artista": "Videoarte",
+    "ano": 0,
+    "era": "origem",
+    "nivel": "lista",
+    "areas": [
+      "Arte",
+      "Videoarte"
+    ],
+    "funcao": "Vídeo em colares",
+    "descricao": "",
+    "premios": [],
+    "videos": [
+      {
+        "titulo": "Igapó",
+        "url": "https://www.youtube.com/watch?v=LNRDbghrdP4"
+      }
+    ],
+    "link": "",
+    "imagem": "",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Mapa do Náufrago",
+    "artista": "Trabalho pessoal",
+    "ano": 0,
+    "era": "origem",
+    "nivel": "lista",
+    "areas": [
+      "Arte"
+    ],
+    "funcao": "Obra em site",
+    "descricao": "",
+    "premios": [],
+    "videos": [],
+    "link": "https://deriva.hotglue.me/",
+    "imagem": "",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Jacaré-robô de placas e raízes",
+    "artista": "Imagem generativa",
+    "ano": 0,
+    "era": "lab",
+    "nivel": "lista",
+    "areas": [
+      "3D",
+      "Arte"
+    ],
+    "funcao": "Concepção e geração de imagem",
+    "descricao": "Estudo para cenografia e visuais de palco.",
+    "premios": [],
+    "videos": [],
+    "link": "",
+    "imagem": "media/lab-jacare.jpg",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Barco de chapas e LED",
+    "artista": "Imagem generativa",
+    "ano": 0,
+    "era": "lab",
+    "nivel": "lista",
+    "areas": [
+      "3D",
+      "Arte"
+    ],
+    "funcao": "Concepção e geração de imagem",
+    "descricao": "Estudo para cenografia e visuais de palco.",
+    "premios": [],
+    "videos": [],
+    "link": "",
+    "imagem": "media/lab-barco.jpg",
+    "imagem_hover": "",
+    "blocos": []
+  },
+  {
+    "titulo": "Festa de seres de luz no rio",
+    "artista": "Imagem generativa",
+    "ano": 0,
+    "era": "lab",
+    "nivel": "lista",
+    "areas": [
+      "3D",
+      "Arte"
+    ],
+    "funcao": "Concepção e geração de imagem",
+    "descricao": "Estudo para cenografia e visuais de palco.",
+    "premios": [],
+    "videos": [],
+    "link": "",
+    "imagem": "media/lab-rio.jpg",
+    "imagem_hover": "",
+    "blocos": []
+  }
+]

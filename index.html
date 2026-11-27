@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucas Mariano · @sushidesereia</title>
+<meta name="description" content="Lucas Mariano (@sushidesereia): direção criativa, visuais de show, videoclipes, 3D, cenografia e tecnologias imersivas. Ancestral futurismo amazônico.">
+<meta property="og:title" content="Lucas Mariano · @sushidesereia">
+<meta property="og:description" content="Direção criativa, visuais de show, videoclipes, 3D e tecnologias imersivas.">
+<meta property="og:image" content="media/lucas-retrato.jpg">
+<meta name="theme-color" content="#03060a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2303060a'/%3E%3Cpath d='M3 8h2V6h2V5h3v1h2v2h1V7h1v4h-1v-1h-1v2h-2v1H7v-1H5v-2H3z' fill='%233dffa2'/%3E%3Crect x='10' y='7' width='1' height='1' fill='%2303060a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=VT323&family=Share+Tech+Mono&family=Major+Mono+Display&family=Space+Mono:wght@400;700&family=Courier+Prime:wght@400;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#trabalhos">Pular para os trabalhos</a>
+<canvas id="abyss" aria-hidden="true"></canvas>
+<div class="scan" aria-hidden="true"></div>
+<div class="signal" aria-hidden="true"><i id="signalBar"></i></div>
+
+<header class="top">
+  <a class="brand" href="#inicio" aria-label="Início"><span class="caret">&gt;</span> lucas_mariano<span class="blink">_</span></a>
+  <nav class="nav" aria-label="Seções">
+    <a class="btn" href="#quem" data-text="quem">quem</a>
+    <a class="btn" href="#trabalhos" data-text="trabalhos">trabalhos</a>
+    <a class="btn" href="#galeria" data-text="galeria">galeria</a>
+    <a class="btn" href="#lab" data-text="lab">lab</a>
+    
+    <a class="btn" href="curriculo.html" data-text="currículo">currículo</a>
+    <a class="btn" href="#contato" data-text="contato">contato</a>
+  </nav>
+</header>
+
+<main>
+  <div class="stickers" id="stickers" aria-hidden="true"></div>
+  <section class="hero" id="inicio" aria-label="Abertura">
+    <div class="hero-carousel" id="carousel" aria-hidden="true"></div>
+    <div class="hero-vignette" aria-hidden="true"></div>
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="vhs"><button type="button" class="rec" data-egg="rec" aria-label="Gravação">● REC</button><span id="tc">00:00:00:00</span><span>▶ PLAY</span></div>
+
+    <div class="win hero-term">
+      <div class="win-bar"><span>sereia://boot — sereiaOS 1.0</span><span class="win-btns" aria-hidden="true">◌ ◌ ●</span></div>
+      <div class="win-body">
+        <h1 class="sr">Lucas Mariano, @sushidesereia</h1>
+        <pre class="boot" id="boot" aria-hidden="true"></pre>
+        <p class="handle"><span class="prompt">@sushidesereia</span>:~$ <span id="heroSub" class="sub">direção criativa · visuais de show · videoclipes · 3D</span><span class="blink">█</span></p>
+        <ul class="socials" id="socials" aria-label="Redes e contatos"></ul>
+      </div>
+    </div>
+  </section>
+
+  <nav class="marquee" aria-label="Filtrar trabalhos por área">
+    <div class="marquee-track" id="marquee"></div>
+    <div class="marquee-track rev" id="marquee2" aria-hidden="true"></div>
+  </nav>
+
+  <section class="band quem" id="quem" aria-label="Quem sou">
+    <div class="wrap">
+      <div class="win quem-win">
+        <div class="win-bar"><span>sereia://quem_sou.txt</span><span class="win-btns" aria-hidden="true">◌ ◌ ●</span></div>
+        <div class="win-body quem-body">
+          <figure class="bio-photo fx" id="bioPhoto">
+            <img id="bioImg" alt="Retrato de Lucas Mariano" width="1200" height="1500">
+            <img id="bioImgHover" class="hover" alt="" aria-hidden="true" width="1200" height="1500">
+            <figcaption id="bioCredit"></figcaption>
+          </figure>
+          <div class="bio-text">
+            <h2 data-glyph>Quem sou</h2>
+            <p class="bio-lead" id="bioShort"></p>
+            <ul class="quem-tags" id="quemTags" aria-label="Áreas"></ul>
+            <details class="more" id="bioMore">
+              <summary class="btn" data-text="+ ler mais"><span>+ ler mais</span></summary>
+              <div id="bioLong" class="bio-long"></div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="trabalhos">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 data-glyph>Trabalhos</h2>
+        <p class="sec-lead" data-type>Música, festivais, marcas e motion, de 2019 para cá. Clique para abrir o vídeo e a ficha.</p>
+      </div>
+      <div class="works-bar">
+        <div class="filters" id="filters" role="toolbar" aria-label="Filtrar por área"></div>
+        <div class="layouts" id="layouts" role="group" aria-label="Escolher layout">
+          <span class="lbl">layout:</span>
+          <button type="button" class="btn" data-layout="grade" data-text="▦ grade">▦ grade</button>
+          <button type="button" class="btn" data-layout="mosaico" data-text="▤ mosaico">▤ mosaico</button>
+          <button type="button" class="btn" data-layout="lista" data-text="☰ lista">☰ lista</button>
+          <button type="button" class="btn" data-layout="terminal" data-text="&gt;_ terminal">&gt;_ terminal</button>
+        </div>
+      </div>
+      <div class="works" id="works"></div>
+      <details class="arquivo" id="arquivo">
+        <summary class="btn"><span id="arqLabel">[+] abrir arquivo</span></summary>
+        <ol class="index" id="indexArq"></ol>
+      </details>
+    </div>
+  </section>
+
+  <section class="band" id="galeria">
+    <div class="mini-hero" aria-hidden="true">
+      <div class="hero-carousel" data-set="origem"></div>
+      <div class="hero-vignette"></div>
+      <canvas class="ptext" data-a="artes visuais" data-b="2009 — 2019"></canvas>
+      <span class="mini-tag">CANAL 02 · GALERIA DE ARTE</span>
+    </div>
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 data-glyph id="origemTitle">Origem</h2>
+        <p class="sec-lead" id="origemText"></p>
+      </div>
+      <div class="wall" id="wall" tabindex="0" aria-label="Obras de artes visuais, 2009 a 2019"></div>
+    </div>
+  </section>
+
+  <section class="mini-hero sig" aria-hidden="true">
+    <div class="hero-carousel" data-set="sig"></div>
+    <div class="hero-vignette"></div>
+    <canvas class="ptext" data-a="@sushidesereia" data-b="@logo"></canvas>
+    <span class="mini-tag">CANAL 03 · LABORATÓRIO</span>
+  </section>
+
+  <section class="band" id="lab">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 data-glyph>Laboratório</h2>
+        <p class="sec-lead" data-type>Imagens soltas de pesquisa para cenografia e visuais de palco. Passe o mouse para abrir espaço; clique para ver grande.</p>
+      </div>
+      <div class="cloud" id="cloud" aria-label="Imagens do laboratório"></div>
+    </div>
+  </section>
+</main>
+
+<section class="mini-hero outro" aria-label="Encerramento">
+  <div class="hero-carousel" data-set="outro" aria-hidden="true"></div>
+  <div class="hero-vignette" aria-hidden="true"></div>
+  <canvas class="ptext" data-a="@logo" data-b="@sushidesereia" aria-hidden="true"></canvas>
+  <p class="outro-text">fim da transmissão<span class="blink">_</span> obrigado por sintonizar</p>
+</section>
+
+<footer class="band foot" id="contato">
+  <div class="wrap foot-grid">
+    <div>
+      <h2 data-glyph>Contato</h2>
+      <p class="foot-mail"><a id="mailLink" href="#"></a></p>
+      <p class="foot-phone" id="phoneWrap" hidden><span>fone/whatsapp</span> <a id="phoneLink" href="#"></a></p>
+      <ul class="socials" id="socialsFoot" aria-label="Redes e contatos"></ul>
+      <p class="foot-share"><button type="button" class="btn" id="shareSite" data-text="[compartilhar este site]">[compartilhar este site]</button></p>
+    </div>
+    <div class="retro">
+      <img class="logo-foot" id="footLogo" alt="Lucas Mariano" width="700" height="300">
+      <p class="counter">sinal recebido <b id="counter">000001</b> vezes neste navegador</p>
+      <div class="badges" aria-hidden="true">
+        <span class="badge">melhor visto em 800×600</span>
+        <span class="badge pink">feito na Amazônia</span>
+        <span class="badge">HTML + JavaScript</span>
+      </div>
+      <p class="construction" data-egg="obra" tabindex="0" role="button" aria-label="Sempre em construção">⚠ sempre em construção ⚠</p>
+      <p class="eggs-count" id="eggsCount" aria-live="polite">segredos encontrados: 0/7</p>
+      <p class="small">© <span id="year"></span> Lucas Gouvêa Mariano · Belém, Pará · <a class="login-link" href="admin/">login ▸</a></p>
+    </div>
+  </div>
+</footer>
+
+<dialog class="modal win" id="modal" aria-labelledby="mTitle">
+  <div class="win-bar"><span id="mBar">trabalho.exe</span><button type="button" class="m-close" id="mClose" aria-label="Fechar">×</button></div>
+  <div class="m-stage">
+    <div class="m-media" id="mMedia"></div>
+    <div class="m-strip" id="mStrip" aria-label="Galeria do trabalho"></div>
+  </div>
+  <div class="m-grid">
+    <article class="m-main">
+      <p class="m-meta" id="mMeta"></p>
+      <h3 id="mTitle"></h3>
+      <div class="m-desc" id="mDesc"></div>
+      <div class="m-blocks" id="mBlocks"></div>
+    </article>
+    <aside class="m-side">
+      <p class="m-awards" id="mAwards"></p>
+      <dl class="m-role"><dt>&gt; FUNÇÃO</dt><dd id="mRole"></dd></dl>
+      <p class="m-side-lab">&gt; TAGS</p>
+      <p class="m-tags" id="mTags"></p>
+      <p class="m-links" id="mLinks"></p>
+      <p class="m-share"><button type="button" class="btn" id="mShare" data-text="[COMPARTILHAR]">[COMPARTILHAR]</button></p>
+    </aside>
+  </div>
+</dialog>
+
+<div class="errs" id="errs" aria-live="polite"></div>
+<canvas id="trail" aria-hidden="true"></canvas>
+<div class="egg-layer" id="eggLayer" aria-live="polite"></div>
+
+<script src="assets/frases.js"></script>
+<script src="assets/share.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+# Configuração do Pages CMS (https://app.pagescms.org)
+# Define o que aparece no painel de edição do portfólio.
+
+media:
+  input: media
+  output: media
+
+content:
+  - name: trabalhos
+    label: Trabalhos
+    type: file
+    path: data/trabalhos.json
+    format: json
+    list: true
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: artista
+        label: Artista ou cliente
+        type: string
+      - name: ano
+        label: Ano (deixe 0 se não souber)
+        type: number
+      - name: nivel
+        label: Visibilidade
+        type: select
+        options:
+          values:
+            - name: destaque
+              label: Destaque (blocos grandes no topo)
+            - name: lista
+              label: Lista principal
+            - name: arquivo
+              label: Arquivo (escondido, abre num botão)
+      - name: era
+        label: Seção
+        type: select
+        options:
+          values:
+            - name: agora
+              label: Trabalhos (2019 para cá)
+            - name: origem
+              label: Galeria de arte (origem)
+            - name: lab
+              label: Laboratório
+      - name: areas
+        label: Áreas (uma por linha; escreva novas quando quiser, elas viram filtros)
+        type: string
+        list: true
+      - name: funcao
+        label: Minha função (da ficha técnica)
+        type: string
+      - name: descricao
+        label: Descrição
+        type: text
+      - name: premios
+        label: Prêmios e seleções (um por linha)
+        type: string
+        list: true
+      - name: videos
+        label: Vídeos do YouTube
+        type: object
+        list: true
+        fields:
+          - name: titulo
+            label: Nome do vídeo
+            type: string
+          - name: url
+            label: Link do YouTube (vídeo ou playlist)
+            type: string
+      - name: link
+        label: Outro link (site, matéria, Vimeo)
+        type: string
+      - name: imagem
+        label: Imagem de capa
+        type: image
+      - name: imagem_hover
+        label: Imagem que aparece ao passar o mouse
+        type: image
+      - name: blocos
+        label: Conteúdo da página do trabalho (blocos)
+        type: object
+        list: true
+        fields:
+          - name: tipo
+            label: Tipo
+            type: select
+            options:
+              values: [texto, galeria, video, 3d, ficha, citacao, link]
+          - name: titulo
+            label: Título do bloco
+            type: string
+          - name: texto
+            label: Texto (ficha = "Função: Nome" por linha)
+            type: text
+          - name: url
+            label: Link (vídeo, arquivo .glb, site ou autor da citação)
+            type: string
+          - name: imagens
+            label: Imagens da galeria
+            type: image
+            list: true
+
+  - name: perfil
+    label: Perfil e textos
+    type: file
+    path: data/site.json
+    format: json
+    fields:
+      - name: nome
+        label: Nome artístico
+        type: string
+      - name: nome_completo
+        label: Nome completo
+        type: string
+      - name: codinome
+        label: Codinome (aparece na abertura)
+        type: string
+      - name: assinatura
+        label: Assinatura curta
+        type: string
+      - name: bio_curta
+        label: Bio curta
+        type: text
+      - name: bio_longa
+        label: Bio longa (separe os parágrafos com uma linha em branco)
+        type: text
+      - name: foto
+        label: Foto da bio
+        type: image
+      - name: foto_hover
+        label: Foto que aparece ao passar o mouse
+        type: image
+      - name: credito_foto
+        label: Crédito das fotos
+        type: string
+      - name: logo
+        label: Logotipo (PNG transparente, letras claras)
+        type: image
+      - name: origem_titulo
+        label: Título da seção Origem
+        type: string
+      - name: origem_texto
+        label: Texto da seção Origem
+        type: text
+      - name: email
+        label: E-mail de contato
+        type: string
+      - name: telefone
+        label: Telefone / WhatsApp
+        type: string
+      - name: layout_trabalhos
+        label: Layout inicial dos trabalhos
+        type: select
+        options:
+          values: [grade, mosaico, lista, terminal]
+      - name: instagram
+        label: Link do Instagram
+        type: string
+      - name: lattes
+        label: Link do Lattes
+        type: string
+      - name: tags
+        label: Áreas no letreiro
+        type: string
+        list: true
+      - name: links
+        label: Redes e contatos (aparecem na abertura e no rodapé)
+        type: object
+        list: true
+        fields:
+          - name: rotulo
+            label: Nome (ex. instagram)
+            type: string
+          - name: url
+            label: Link
+            type: string
+      - name: carrossel
+        label: Imagens do carrossel da abertura
+        type: image
+        list: true
+      - name: carrossel_origem
+        label: Imagens do carrossel da seção Origem
+        type: image
+        list: true
+      - name: carrossel_final
+        label: Imagens do carrossel do encerramento
+        type: image
+        list: true
+      - name: erros
+        label: Mensagens de erro que aparecem na tela
+        type: string
+        list: true
+      - name: lab
+        label: Laboratório (imagens generativas)
+        type: object
+        list: true
+        fields:
+          - name: imagem
+            label: Imagem
+            type: image
+          - name: legenda
+            label: Legenda
+            type: string
+      - name: gifs
+        label: GIFs do rastro do mouse (cole links do GifCities)
+        type: string
+        list: true
+
+  - name: curriculo
+    label: Currículo
+    type: file
+    path: data/curriculo.json
+    format: json
+    list: true
+    fields:
+      - name: ano
+        label: Ano (0 = sem data)
+        type: number
+      - name: titulo
+        label: Título
+        type: string
+      - name: area
+        label: Área
+        type: string
+      - name: tipo
+        label: Tipo (exposição, clipe, prêmio…)
+        type: string
+      - name: descricao
+        label: Descrição
+        type: text
+      - name: link
+        label: Link
+        type: string

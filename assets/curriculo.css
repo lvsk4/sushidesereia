@@ -1,0 +1,57 @@
+/* Página de currículo: mesma identidade, leitura em lista */
+.cv-page{background:radial-gradient(120% 60% at 50% 0%,#071030,#03060a 60%) fixed}
+.cv{padding-top:clamp(90px,10vw,130px)}
+.cv h1{font-size:var(--fs-h2);margin:0;line-height:1;text-shadow:3px 3px 0 rgba(255,79,216,.55)}
+.cv-head-body{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.cv-name{font:var(--fs-h3)/1.1 var(--vt);margin:12px 0 6px}
+.cv-name span{color:var(--pink)}
+.cv-bio{color:var(--mute);max-width:60ch;margin:0 0 16px}
+.cv-actions{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.cv-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;margin:0;background:var(--line);border:1px solid var(--line)}
+.cv-stats div{background:#030a0e;padding:12px 14px}
+.cv-stats dt{font:16px var(--vt);color:var(--mute)}
+.cv-stats dd{margin:0;font:clamp(34px,3vw,52px)/1 var(--vt);color:var(--green)}
+.cv-label{font:var(--fs-ui) var(--vt);color:var(--green);margin:clamp(28px,4vw,48px) 0 8px}
+.cv-label small{color:var(--mute);font-size:.8em}
+.years{display:flex;align-items:flex-end;gap:3px;height:140px;padding:8px 0 0;border-bottom:2px solid var(--green);overflow-x:auto}
+.yr{all:unset;flex:1 0 22px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;cursor:pointer;position:relative}
+.yr i{display:block;width:100%;background:linear-gradient(var(--pink),var(--green));min-height:3px;transform-origin:bottom;animation:grow .8s cubic-bezier(.2,.8,.2,1) both}
+.yr b{position:absolute;bottom:calc(100% - 4px);font:14px var(--vt);color:var(--ink);opacity:0;transition:opacity .2s}
+.yr span{font:13px var(--vt);color:var(--mute);writing-mode:vertical-rl;transform:rotate(180deg);margin-top:4px;position:absolute;top:100%}
+.yr:hover b,.yr:focus-visible b,.yr.on b{opacity:1}
+.yr.on i{background:var(--warn)}
+.yr:focus-visible{outline:2px dashed var(--warn)}
+.cv-years{margin-bottom:56px}
+@keyframes grow{from{transform:scaleY(0)}}
+.cv-controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin:8px 0 14px}
+.search{display:flex;align-items:center;gap:8px;flex:1 1 320px;font:var(--fs-ui) var(--vt);color:var(--green)}
+.search input{flex:1;min-height:44px;font:16px var(--mono);color:var(--ink);background:#000;border:2px solid var(--green);padding:6px 10px}
+.search input:focus{outline:none;border-color:var(--pink);box-shadow:4px 4px 0 var(--pink)}
+.views{display:flex;gap:6px}
+.cv-count{font:var(--fs-ui) var(--vt);color:var(--mute);margin:0 0 10px}
+.cv-group{margin:0 0 28px}
+.cv-group h2{font:400 clamp(36px,4vw,64px)/1 var(--vt);color:var(--pink);text-shadow:none;margin:0 0 8px;position:sticky;top:64px;background:linear-gradient(#03060a 70%,transparent);padding:6px 0;z-index:2}
+.cv-item{display:grid;grid-template-columns:clamp(56px,6vw,80px) minmax(0,1fr) auto;gap:6px 18px;padding:12px 4px;border-top:1px dashed var(--line);animation:inl .35s steps(4) both}
+.cv-item:hover{background:rgba(61,255,162,.07)}
+.cv-y{font:22px var(--vt);color:var(--pink)}
+.cv-t{font:400 clamp(20px,.8vw + 15px,28px)/1.1 var(--vt)}
+.cv-d{grid-column:2;color:var(--mute);font-size:.92em;margin:2px 0 0}
+.cv-tags{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;align-self:start}
+.cv-item a{color:var(--green)}
+.cv-item mark{background:var(--warn);color:#111}
+@keyframes inl{from{opacity:0;transform:translateX(-10px)}}
+@media (max-width:760px){
+  .cv-head-body{grid-template-columns:minmax(0,1fr)}
+  .cv-item{grid-template-columns:52px minmax(0,1fr)}
+  .cv-tags{grid-column:2;justify-content:flex-start}
+}
+@media print{
+  .top,.scan,.cv-controls,.filters,.cv-years,.cv-actions,.errs{display:none!important}
+  body,.cv-page{background:#fff!important;color:#000}
+  .win{box-shadow:none;border:1px solid #000;background:#fff}
+  .win-bar{background:#000;color:#fff}
+  .cv-item{animation:none;break-inside:avoid;border-color:#999}
+  .cv-y,.cv-group h2{color:#000;position:static}
+  .cv-d,.cv-bio{color:#333}
+  .tag{color:#000;border-color:#000}
+}

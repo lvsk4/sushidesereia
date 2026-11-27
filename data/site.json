@@ -1,0 +1,105 @@
+{
+  "nome": "Lucas Mariano",
+  "nome_completo": "Lucas Gouvêa Mariano",
+  "codinome": "@sushidesereia",
+  "assinatura": "ancestral futurismo amazônico",
+  "bio_curta": "Multiartista paraense. Direção criativa, visuais de show, videoclipes, 3D e tecnologias imersivas, da rua aos palcos internacionais.",
+  "bio_longa": "Lucas Mariano, o @sushidesereia, é multiartista com atuação nas cenas de música, cinema, moda e arte digital. Seu trabalho de criação de imagens atravessa design, audiovisual, 3D, cenografia e tecnologias imersivas.\n\nAssinou direções criativas e visuais de shows de Gaby Amarantos, Dona Onete, Gang do Eletro, Felix Robatto, Luísa e os Alquimistas, Viviane Batidão, Felipe Cordeiro, LEOA, Dusouto e Taj Ma House. Dirigiu clipes como Ilha do Marajó, Cachaça de Jambu e Malokera, e o visualizer do remix de Xirley, Melhor Visualizer no MVF 2023.\n\nFez a capa de TECNOSHOW, de Gaby Amarantos, álbum vencedor do Grammy Latino, e co-assina com ela a direção criativa da era Rock Doido. Foi diretor visual e VJ de festivais como Festival LED, Psica, Lambateria e Amazônia Mapping, e criou ativações para Rock in Rio, Lollapalooza Chile e Argentina, Natura e ÖUS. Fez a direção de arte do longa Antônio Odisseia, de Thales Banzai.\n\nHá mais de 15 anos na cena do Pará e na cena nacional, trabalha na vanguarda de uma estética ancestral futurística amazônica.",
+  "foto": "media/lucas-retrato.jpg",
+  "foto_hover": "media/lucas-backstage.jpg",
+  "credito_foto": "Fotos: Jefferson Carvalho (@jeffersoncarvalhoworld)",
+  "logo": "media/logo-lucas-mariano.png",
+  "origem_titulo": "Antes do palco, a galeria",
+  "origem_texto": "De 2009 a 2019, o trabalho de Lucas esteve nas artes visuais: performance, videoarte, gravura, instalação e mapas. Cofundou o qUALQUER qUOLETIVO com Wellington Romário, formou-se em Artes Visuais na UFPA e entrou no grupo de pesquisa LabAmpe. Foi premiado no Diário Contemporâneo de Fotografia e no Xumucuís de Arte Digital, entrou no catálogo da 31ª Bienal de São Paulo e exibiu em Glasgow. Coorganizou o Festival Amazônia Mapping. É daí que vêm o glitch, a projeção e o rio que hoje sobem ao palco.",
+  "email": "gouvea.lucas@gmail.com",
+  "instagram": "https://www.instagram.com/sushidesereia/",
+  "lattes": "http://lattes.cnpq.br/4088233453197232",
+  "artistas": [
+    "Gaby Amarantos",
+    "Dona Onete",
+    "Gang do Eletro",
+    "Felix Robatto",
+    "Luísa e os Alquimistas",
+    "Viviane Batidão",
+    "Felipe Cordeiro",
+    "LEOA",
+    "Dusouto",
+    "Taj Ma House",
+    "Bando Mastodontes",
+    "Liniker"
+  ],
+  "gifs": [],
+  "tags": [
+    "Direção criativa",
+    "Direção de arte",
+    "Videoclipe",
+    "Visualizer",
+    "Visuais",
+    "VJ",
+    "Mapping",
+    "Motion",
+    "3D",
+    "Cenografia",
+    "Marca",
+    "Festivais",
+    "Tecnologias imersivas",
+    "Capa e design",
+    "Cinema",
+    "Arte",
+    "Performance",
+    "Exposições",
+    "Videoarte"
+  ],
+  "links": [
+    {
+      "rotulo": "instagram",
+      "url": "https://www.instagram.com/sushidesereia/"
+    },
+    {
+      "rotulo": "e-mail",
+      "url": "mailto:gouvea.lucas@gmail.com"
+    },
+    {
+      "rotulo": "currículo",
+      "url": "curriculo.html"
+    }
+  ],
+  "carrossel": [
+    "media/capa-tecnoshow.jpg",
+    "media/lab-jacare.jpg",
+    "media/capa-pirarucool.jpg",
+    "media/performance-1.jpg",
+    "media/lab-barco.jpg",
+    "media/capa-purake.jpg",
+    "media/lucas-dj.jpg",
+    "media/origem-sem-titulo.jpg",
+    "media/capa-elixir.jpg",
+    "media/lab-rio.jpg",
+    "media/origem-mapas.jpg",
+    "media/performance-2.jpg"
+  ],
+  "erros": [
+    "ERRO 0x5H4RE: este conteúdo é bom demais pra ficar só aqui",
+    "AVISO: buffer cheio de vídeos. compartilhe para liberar espaço",
+    "FALHA DE SINAL: mande este link pra alguém antes que a conexão caia",
+    "ERRO 404: seus amigos ainda não viram isto",
+    "ERRO 0x5E: sereia fora d'água. espalhe o sinal."
+  ],
+  "carrossel_origem": [
+    "media/performance-1.jpg",
+    "media/origem-sem-titulo.jpg",
+    "media/origem-registros-permeaveis.jpg",
+    "media/performance-2.jpg",
+    "media/origem-mapas.jpg"
+  ],
+  "carrossel_final": [
+    "media/lab-rio.jpg",
+    "media/lucas-dj.jpg",
+    "media/lab-jacare.jpg",
+    "media/capa-tecnoshow.jpg",
+    "media/lab-barco.jpg",
+    "media/lucas-backstage.jpg"
+  ],
+  "telefone": "",
+  "layout_trabalhos": "grade"
+}

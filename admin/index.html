@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Login · painel do portfólio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2303060a'/%3E%3Cpath d='M5 7V5a3 3 0 0 1 6 0v2h1v7H4V7zm2 0h2V5a1 1 0 0 0-2 0z' fill='%233dffa2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=VT323&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body class="adm">
+
+<section class="login" id="loginView">
+  <form class="win login-win" id="loginForm" autocomplete="on">
+    <div class="win-bar"><span>sereiaOS :: acesso restrito</span><span class="win-btns" aria-hidden="true">◌ ◌ ●</span></div>
+    <div class="win-body">
+      <p class="lock" aria-hidden="true">🔒</p>
+      <h1>Painel do portfólio</h1>
+      <p class="hint">Entre com a chave de acesso do GitHub (token) do repositório do site. Só quem tem a chave consegue editar.</p>
+      <label>usuário do GitHub<input id="fOwner" name="username" required autocomplete="username" placeholder="sushidesereia"></label>
+      <label>repositório<input id="fRepo" required placeholder="sushidesereia.github.io"></label>
+      <label>ramo (branch)<input id="fBranch" value="main" required></label>
+      <label>chave de acesso (token)<input id="fToken" type="password" name="password" required autocomplete="current-password" placeholder="github_pat_…"></label>
+      <label class="check"><input type="checkbox" id="fRemember"> lembrar neste computador</label>
+      <p class="actions"><button class="btn" type="submit" data-text="[ entrar ]">[ entrar ]</button></p>
+      <p class="err" id="loginErr" role="alert"></p>
+      <details class="help">
+        <summary>como criar a chave de acesso?</summary>
+        <ol>
+          <li>No GitHub, abra <b>Settings → Developer settings → Personal access tokens → Fine-grained tokens</b>.</li>
+          <li>Clique em <b>Generate new token</b>. Dê um nome, como "painel portfólio", e uma validade.</li>
+          <li>Em <b>Repository access</b>, escolha <b>Only select repositories</b> e marque o repositório do site.</li>
+          <li>Em <b>Permissions → Repository permissions → Contents</b>, escolha <b>Read and write</b>.</li>
+          <li>Gere o token, copie e cole aqui. Guarde num lugar seguro: o GitHub só mostra uma vez.</li>
+        </ol>
+      </details>
+    </div>
+  </form>
+</section>
+
+<section class="app" id="appView" hidden>
+  <header class="adm-top">
+    <span class="who" id="who"></span>
+    <nav class="tabs" role="tablist">
+      <button class="btn" role="tab" data-tab="trabalhos" aria-selected="true">trabalhos</button>
+      <button class="btn" role="tab" data-tab="perfil" aria-selected="false">perfil e textos</button>
+      <button class="btn" role="tab" data-tab="curriculo" aria-selected="false">currículo</button>
+      <button class="btn" role="tab" data-tab="imagens" aria-selected="false">imagens</button>
+    </nav>
+    <span class="top-actions">
+      <span class="dirty" id="dirty" hidden>● alterações não salvas</span>
+      <button class="btn save" id="saveBtn" data-text="[ salvar no site ]">[ salvar no site ]</button>
+      <a class="btn" href="../" target="_blank" rel="noopener" data-text="ver site ↗">ver site ↗</a>
+      <button class="btn" id="logout" data-text="sair">sair</button>
+    </span>
+  </header>
+  <p class="status" id="status" aria-live="polite"></p>
+
+  <div class="pane" id="pane-trabalhos" role="tabpanel">
+    <aside class="list-col">
+      <div class="list-tools">
+        <input id="wq" type="search" placeholder="buscar trabalho…" aria-label="Buscar trabalho">
+        <select id="wEra" aria-label="Seção"><option value="">todas as seções</option><option value="agora">trabalhos</option><option value="origem">galeria (origem)</option><option value="lab">laboratório</option></select>
+        <button class="btn" id="wNew" data-text="+ novo">+ novo</button>
+      </div>
+      <ol class="wlist" id="wList"></ol>
+    </aside>
+    <form class="win edit-col" id="wForm" onsubmit="return false">
+      <div class="win-bar"><span id="wFormTitle">editar trabalho</span></div>
+      <div class="win-body form-grid" id="wFields"></div>
+    </form>
+  </div>
+
+  <div class="pane" id="pane-perfil" role="tabpanel" hidden>
+    <form class="win" onsubmit="return false"><div class="win-bar"><span>perfil.cfg</span></div><div class="win-body form-grid" id="pFields"></div></form>
+  </div>
+
+  <div class="pane" id="pane-curriculo" role="tabpanel" hidden>
+    <div class="list-tools">
+      <input id="cq" type="search" placeholder="buscar no currículo…" aria-label="Buscar no currículo">
+      <button class="btn" id="cNew" data-text="+ nova entrada">+ nova entrada</button>
+      <button class="btn" id="cSort" data-text="ordenar por ano">ordenar por ano</button>
+    </div>
+    <div class="cv-table-wrap"><table class="cv-table"><thead><tr><th>ano</th><th>título</th><th>área</th><th>tipo</th><th>descrição</th><th>link</th><th></th></tr></thead><tbody id="cBody"></tbody></table></div>
+    <datalist id="dlAreasCv"></datalist><datalist id="dlTiposCv"></datalist>
+  </div>
+
+  <div class="pane" id="pane-imagens" role="tabpanel" hidden>
+    <div class="upload win">
+      <div class="win-bar"><span>enviar imagens, vídeos curtos e objetos 3D (.glb)</span></div>
+      <div class="win-body">
+        <p class="hint">As imagens vão para a pasta <code>media/</code>. Fotos grandes são reduzidas para no máximo 1800 px antes de enviar.</p>
+        <input type="file" id="upFiles" accept="image/*,.glb,.gltf,video/mp4,video/webm" multiple>
+        <button class="btn" id="upBtn" data-text="[ enviar ]">[ enviar ]</button>
+      </div>
+    </div>
+    <div class="media-grid" id="mediaGrid"></div>
+  </div>
+
+  <datalist id="dlAreas"></datalist>
+  <datalist id="dlMedia"></datalist>
+</section>
+
+<script src="admin.js"></script>
+</body>
+</html>
