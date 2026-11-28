@@ -45,6 +45,15 @@ No rodapé do site há um link discreto **login ▸**. Ele abre `seusite/admin/`
 A chave nunca vai para o repositório: fica só no navegador de quem entrou. Se perder ou vazar,
 apague a chave no GitHub e crie outra.
 
+### Editor de projetos (v7)
+Em cada trabalho, a barra **+ ADICIONAR** cria blocos de texto, imagem, vídeo, áudio, arquivo, 3D, ficha, citação ou link.
+- **Vídeo**: cole o link do YouTube, Vimeo ou um .mp4 — a prévia aparece na hora.
+- **Áudio**: cole o link do SoundCloud ou Spotify (faixa, álbum, playlist) ou envie um .mp3.
+- **Imagem**: arraste fotos para dentro do bloco (ou clique para escolher). Antes de enviar abre o recorte: original, quadrada 1:1, vertical 4:5 ou wide 16:9, com zoom. As imagens enviadas viram a galeria do projeto e também passam no card quando o mouse desliza por cima.
+- **Arquivo**: arraste um PDF ou outro arquivo (até ~25 MB) e ele vira um botão de download.
+- Os campos de imagem (capa, imagem do hover) também aceitam arrastar e soltar com recorte.
+Depois de enviar, clique em **salvar no site** para publicar.
+
 ## 3. Editar com o Pages CMS (alternativa)
 
 1. Entre em **app.pagescms.org** e clique em *Sign in with GitHub*.

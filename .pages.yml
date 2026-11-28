@@ -88,7 +88,7 @@ content:
             label: Tipo
             type: select
             options:
-              values: [texto, galeria, video, 3d, ficha, citacao, link]
+              values: [texto, galeria, video, audio, arquivo, 3d, ficha, citacao, link]
           - name: titulo
             label: Título do bloco
             type: string

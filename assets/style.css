@@ -523,32 +523,6 @@ a.tag:hover,a.tag:focus-visible{color:var(--bg);background:var(--green);border-c
 .mini-hero.sig{margin:0;height:clamp(220px,34vh,420px);z-index:1}
 .mini-hero.sig + .band{padding-top:clamp(40px,5vw,72px)}
 
-/* galeria de arte compacta, em fileira */
-#galeria .mini-hero{height:clamp(200px,30vh,360px)}
-.wall{display:flex;gap:clamp(16px,2vw,28px);overflow-x:auto;scroll-snap-type:x mandatory;columns:auto;padding:clamp(14px,2vw,24px)}
-.art{flex:0 0 clamp(150px,13vw,210px);scroll-snap-align:start;margin:0}
-.art .frame{padding:6px;border-width:4px}
-.art .frame>img,.art .frame .poster{inset:6px;width:calc(100% - 12px);height:calc(100% - 12px)}
-.plaque{padding:5px 8px;margin-top:8px}
-.plaque b{font-size:17px}
-.plaque span{font-size:11px}
-
-/* laboratório: nuvem de imagens que abre espaço onde o mouse passa */
-.cloud{display:grid;gap:0;padding:clamp(10px,2vw,30px) 0}
-.cl-row{display:flex;height:clamp(200px,24vw,340px)}
-.cl-row+.cl-row{margin-top:-28px}
-.cl{all:unset;box-sizing:border-box;position:relative;flex:1 1 0;min-width:0;margin:0 -14px;cursor:zoom-in;border-radius:4px;overflow:hidden;
-  transform:rotate(var(--rot));transition:flex-grow .55s cubic-bezier(.2,.8,.2,1),transform .4s,box-shadow .3s;animation:clfloat 7s ease-in-out infinite;animation-delay:var(--fl);
-  box-shadow:0 10px 30px rgba(0,0,0,.6);border:1px solid rgba(61,255,162,.25)}
-.cl.r1{animation-direction:reverse}
-.cl .media{position:absolute;inset:0}
-.cl .media>img{width:100%;height:100%;object-fit:cover;object-position:var(--pos);transform:scale(var(--sc));transition:transform .6s}
-.cl:hover,.cl:focus-visible{flex-grow:3.2;z-index:5;transform:rotate(0) scale(1.03);box-shadow:0 0 0 2px var(--green),0 0 40px rgba(61,255,162,.45),8px 8px 0 var(--pink)}
-.cl:hover .media>img{transform:scale(calc(var(--sc) * 1.05))}
-.cloud:hover .cl:not(:hover){filter:brightness(.6)}
-@keyframes clfloat{50%{translate:0 -10px}}
-@media (max-width:700px){.cl-row{height:180px}.cl{margin:0 -8px}}
-
 /* janela do trabalho: palco grande, galeria, coluna de ficha */
 .modal{width:min(1280px,96vw);max-height:94vh}
 .m-stage{background:#000;border-bottom:1px solid var(--line)}
@@ -574,3 +548,78 @@ a.tag:hover,a.tag:focus-visible{color:var(--bg);background:var(--green);border-c
 .term-q input::placeholder{color:rgba(147,183,166,.6)}
 .term-out{color:var(--mute);margin:0 0 8px;min-height:0}
 .term-out p{margin:0 0 8px}.term-out b{color:var(--green)}.term-out .err{color:#ff6b6b}
+
+/* ===== v7 ===== */
+/* faixas de canal: título pequeno, imagens em fatias que deslizam como sinal de TV */
+.mini-hero.chan{height:clamp(190px,30vh,340px)}
+.mini-hero.chan .mini-tag{font-size:clamp(13px,1vw,16px);padding:1px 8px;top:10px}
+.hero-carousel.slices{inset:-8% 0;overflow:hidden;display:grid;grid-template-rows:repeat(9,1fr);will-change:transform}
+.slices .sl{position:relative;overflow:hidden}
+.slices .sl b{position:absolute;inset:0;background-size:100% calc(var(--n) * 100%);background-position:0 calc(var(--i) / (var(--n) - 1) * 100%);
+  filter:saturate(1.3) contrast(1.15) brightness(.72)}
+.slices .sl b+b{transform:translateX(110%)}
+.slices .sl:nth-child(3n) b{filter:saturate(1.6) contrast(1.2) brightness(.8) hue-rotate(-12deg)}
+.slices::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.35) 0 1px,transparent 1px 3px)}
+
+/* galeria de arte em tela cheia, rolagem horizontal */
+.hgal{position:relative;margin-top:clamp(10px,2vw,30px);width:100vw;margin-left:calc(50% - 50vw)}
+.hgal-sticky{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:flex;align-items:center}
+.hgal-track{display:flex;align-items:center;height:100%;will-change:transform;outline:0}
+.hgal .art{flex:0 0 100vw;height:100%;margin:0;position:relative;display:flex;align-items:center;justify-content:center;transform:none;
+  padding:clamp(56px,9vh,96px) clamp(16px,6vw,110px) clamp(64px,11vh,110px)}
+.hgal .art:hover{transform:none}
+.hgal .frame{width:auto;height:100%;max-width:100%;aspect-ratio:4/5;padding:0;border:0;background:#000;box-shadow:0 30px 80px rgba(0,0,0,.7);
+  transform:translateX(calc(var(--o,0) * -6vw)) scale(calc(1 - min(.12, var(--oa,0) * .2)));opacity:calc(1 - min(.6, var(--oa,0) * .9))}
+.hgal .frame>img,.hgal .frame .poster,.hgal .frame .fx-color{inset:0;width:100%;height:100%}
+.hgal .plaque{position:absolute;left:clamp(16px,3vw,48px);bottom:clamp(18px,4vh,44px);margin:0;width:auto;max-width:40ch;background:none;color:var(--ink);box-shadow:none;padding:0;
+  font:12px/1.3 var(--mono);opacity:.75;text-shadow:0 1px 6px #000}
+.hgal .plaque i{display:inline-block;font-style:normal;color:var(--green);margin-right:10px}
+.hgal .plaque b{display:inline;font:400 clamp(18px,1.6vw,24px)/1 var(--vt);letter-spacing:.04em}
+.hgal .plaque span{display:block;color:var(--muted,#9aa);margin-top:4px;font-size:11px}
+.hgal-hud{position:absolute;right:clamp(16px,3vw,48px);bottom:clamp(18px,4vh,44px);display:flex;align-items:center;gap:12px;font:clamp(14px,1.1vw,17px) var(--vt);color:var(--green);opacity:.8;text-transform:uppercase}
+.hgal-bar{display:block;width:clamp(60px,10vw,160px);height:2px;background:rgba(61,255,162,.2)}
+.hgal-bar i{display:block;height:100%;width:0;background:var(--green);transition:width .3s}
+.hgal-hud span:last-child{color:var(--ink);opacity:.6}
+@media (max-width:760px),(hover:none){
+  .hgal-sticky{height:auto;display:block}
+  .hgal-track{overflow-x:auto;scroll-snap-type:x mandatory;height:auto;gap:12px;padding:0 7vw}
+  .hgal .art{flex:0 0 86vw;height:auto;padding:0 0 70px;scroll-snap-align:center}
+  .hgal .frame{width:100%;height:auto;transform:none;opacity:1}
+  .hgal .plaque{left:0;bottom:12px}
+  .hgal-hud{position:static;justify-content:flex-end;padding:0 7vw 10px}
+  .hgal-hud span:last-child{display:none}
+}
+
+/* laboratório: malha em tela cheia, imagens costuradas pelas bordas */
+.mesh{display:grid;gap:2px;width:100vw;margin-left:calc(50% - 50vw);height:100vh;height:100svh;background:var(--green);border-block:2px solid var(--green);
+  grid-template-columns:repeat(var(--C,5),1fr);grid-template-rows:repeat(var(--R,3),1fr);margin-top:clamp(10px,2vw,30px)}
+.mesh .cl{all:unset;box-sizing:border-box;position:relative;overflow:hidden;cursor:zoom-in;background:#000;min-width:0;min-height:0}
+.mesh .cl .media{position:absolute;inset:0;overflow:hidden}
+.mesh .cl .media>img{position:absolute;inset:-6%;width:112%;height:112%;max-width:none;object-fit:cover;object-position:var(--pos);filter:grayscale(1) contrast(1.15) brightness(.85);transition:filter .3s}
+.mesh .cl:hover .media>img,.mesh .cl:focus-visible .media>img{filter:none;animation:fxjit .16s steps(2) infinite}
+.mesh .cl:focus-visible{outline:2px solid var(--pink);outline-offset:-2px;z-index:2}
+@media (max-width:760px){.mesh{height:110vh}}
+
+/* folhear: tracinhos indicando as imagens do projeto */
+.scrub{position:absolute;left:10px;right:10px;bottom:8px;z-index:4;display:flex;gap:4px;pointer-events:none;opacity:0;transition:opacity .2s}
+.scrub i{flex:1;height:2px;background:rgba(255,255,255,.35)}
+.scrub i.on{background:var(--green);box-shadow:0 0 6px var(--green)}
+.tile:hover .scrub,.mo:hover .scrub,.scrubbing .scrub{opacity:1}
+.scrubbing .media>img{animation:none!important}
+
+/* paralaxe: imagem levemente maior que a moldura, deslocada pela rolagem */
+.tile .media>img,.mo .media>img,.tile .media>.fx-color,.mo .media>.fx-color,.bio-photo>img,.bio-photo>.fx-color{transform:translateY(var(--py,0)) scale(1.1)!important}
+.mesh .cl .media>img{transform:translateY(var(--py,0))}
+
+/* erro de compartilhar: menor */
+.err-box.mini{width:min(290px,calc(100vw - 32px))}
+.err-box.mini p{font-size:16px;padding:8px 10px}
+.err-box.mini p::before{width:20px;height:20px;font-size:11px}
+.err-box.mini .win-bar{font-size:14px}
+.err-box.mini button:not(.x){min-height:26px;font-size:15px}
+
+.b-audio iframe{display:block;width:100%;border:0;border-radius:6px;background:#000}
+.b-audio .b-sc{height:166px}.b-audio .b-sp{height:352px}.b-audio .b-sp.one{height:152px}
+.b-audio audio{width:100%;filter:invert(1) hue-rotate(150deg)}
+.b-file .btn{margin-top:6px}
+html,body{overflow-x:clip}
